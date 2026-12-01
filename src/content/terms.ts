@@ -372,7 +372,7 @@ export const TERMS: Term[] = [
     definition:
       "A structural approach to songwriting that prioritizes a coherent story featuring specific characters, settings, and a sequence of events. Unlike purely lyrical or abstract songs, a narrative work functions like a short film or a novella set to music, often employing a clear point of view and a sense of dramatic progression that leads the listener from an established beginning through a conflict toward a resolution, providing a detailed window into a specific life or moment.",
     inDylan:
-      "Dylan uses narrative to turn individual lives into songs that reach beyond their immediate setting. Ballad of Hollis Brown follows a struggling farmer toward a devastating ending, while The Lonesome Death of Hattie Carroll recounts a killing and its aftermath through pointed contrasts of wealth, power, and vulnerability. Later songs such as Lily, Rosemary and the Jack of Hearts weave intersecting characters and events into elaborate plots. He shifts between first-person testimony and an outside narrator, sometimes leaving motives or endings unresolved. Details of work, place, gesture, and conversation let a song suggest a wider social history without losing sight of the people at its center.",
+      "Dylan uses narrative to turn individual lives into songs that reach beyond their immediate setting. Bob Dylan's 115th Dream turns a voyage to America into a comic adventure full of absurd encounters, while The Lonesome Death of Hattie Carroll recounts a killing and its aftermath through pointed contrasts of wealth, power, and vulnerability. Later songs such as Lily, Rosemary and the Jack of Hearts weave intersecting characters and events into elaborate plots. He shifts between first-person testimony and an outside narrator, sometimes leaving motives or endings unresolved. Details of work, place, gesture, and conversation let a song suggest a wider social history without losing sight of the people at its center.",
     example: {
       title: "North Country Blues",
       note:
@@ -404,7 +404,7 @@ export const TERMS: Term[] = [
     definition:
       "One of the world's most prestigious literary honors, established by the will of the Swedish industrialist Alfred Nobel and awarded by the Swedish Academy since 1901. Nobel's will called for recognition of the author who had produced 'the most outstanding work in an ideal direction.' Its laureates have included Yeats, Shaw, Hemingway, García Márquez, and Toni Morrison, spanning languages, countries, and literary traditions. The prize brings international attention to a writer's work and can introduce it to new readers and translators. Its choices also provoke debate about literary value, whose voices receive recognition, and what forms of expression belong within literature.",
     inDylan:
-      "In 2016 the Swedish Academy awarded Dylan the Nobel Prize in Literature 'for having created new poetic expressions within the great American song tradition.' Permanent Secretary Sara Danius announced the decision on 13 October; it met with mixed reactions, celebrated by many and considered controversial by others. Dylan was the first laureate chiefly known as a popular songwriter, and the award reframed the popular song as literature and set off a wide argument about the boundaries of the form \u2014 novelists objecting that a songwriter had taken a slot from literature, critics answering that Homer and Sappho were also meant to be heard rather than read, a comparison Danius made explicitly. Dylan said nothing for two weeks, did not attend the December ceremony, and sent Patti Smith to sing A Hard Rain's a-Gonna Fall in his place; she stopped mid-song, apologised, and began the verse again, a moment that became as remembered as the prize itself. He accepted with a short written speech read on his behalf, admitting he had never once asked himself whether his songs were literature, and delivered the required Nobel lecture only in June 2017, days before the deadline \u2014 a recorded talk in which he traced his writing back to Moby-Dick, All Quiet on the Western Front and the Odyssey, and closed by saying that songs, like plays, are meant to be performed, not read.",
+      "In 2016 the Swedish Academy awarded Dylan the Nobel Prize in Literature 'for having created new poetic expressions within the great American song tradition.' Permanent Secretary Sara Danius announced the decision on October 13th; it met with mixed reactions, celebrated by many and considered controversial by others. Dylan was the first laureate chiefly known as a popular songwriter, and the award reframed the popular song as literature and set off a wide argument about the boundaries of the form \u2014 novelists objecting that a songwriter had taken a slot from literature, critics answering that Homer and Sappho were also meant to be heard rather than read, a comparison Danius made explicitly. Dylan said nothing for two weeks, did not attend the December ceremony, and sent Patti Smith to sing A Hard Rain's a-Gonna Fall in his place; she stopped mid-song, apologised, and began the verse again, a moment that became as remembered as the prize itself. He accepted with a short written speech read on his behalf, admitting he had never once asked himself whether his songs were literature, and delivered the required Nobel lecture only in June 2017, days before the deadline \u2014 a recorded talk in which he traced his writing back to Moby-Dick, All Quiet on the Western Front and the Odyssey, and closed by saying that songs, like plays, are meant to be performed, not read.",
     example: {
       title: "Mr. Tambourine Man",
       note:
@@ -650,13 +650,13 @@ export const TERMS: Term[] = [
     title: "Time Signature",
     categories: ["Music"],
     definition:
-      "A musical notation indicating how many beats are contained in each measure and which note value represents one beat. Most Western popular music adheres to the common 4/4 time signature, but time signatures like 3/4 or 6/8 introduce a rhythmic lilt or circular momentum that alters the emotional weight of a lyric. These structures dictate the pulse of the composition and how the listener perceives the flow of the melody against the harmonic changes.",
+      "A musical notation indicating how many beats are contained in each measure and which note value represents one beat. Most modern Western popular music adheres to the common 4/4 time signature, but time signatures like 3/4 or 6/8 introduce a rhythmic lilt or circular momentum that alters the emotional weight of a lyric. These structures dictate the pulse of the composition and how the listener perceives the flow of the melody against the harmonic changes.",
     inDylan:
       "Dylan frequently employs standard signatures while subverting their rigid constraints through his unique vocal phrasing and unconventional breath control. In Just Like a Woman, he utilizes a lilting 6/8 feel to create a delicate, swaying rhythm that mirrors the song's vulnerability. To Ramona rides a waltzing 3/4 signature, underscoring its folk roots. By stretching syllables across measures, he makes these familiar rhythms feel spontaneous and fresh, often blurring the line between speech and song.",
     example: {
       title: "Sad Eyed Lady of the Lowlands",
       note:
-        "An eleven-minute song carried on a slow, swaying 6/8 feel \u2014 the triple pulse is what lets the verses roll on and on without ever sounding hurried.",
+        "An eleven-minute song carried on a slow, swaying 6/8 feel \u2014 the waltz-like pulse is what lets the verses roll on and on without ever sounding hurried.",
       media: { kind: "youtube", id: "0c1NJPCN6nA", spotifyId: "4jdtLLyEL7wY0TlCdMKhxq" },
     },
     related: ["rhythm"],
@@ -1279,7 +1279,7 @@ export const TERMS: Term[] = [
     example: {
       title: "Alf Leila We Leila (A Thousand and One Nights)",
       note:
-        "An hour-long meditation on a single night of love, where one line can be turned over for minutes at a time — sustained, ornamental phrasing that offers a useful comparison with Dylan's winding vocals on One More Cup of Coffee, without proving a direct influence.",
+        "An hour-long meditation on a single night of love, where one line can be turned over for minutes at a time — sustained, ornamental phrasing.",
       media: { kind: "youtube", id: "MmZDniLCa1c", spotifyId: "0l0DQO6jlzwdKUX6iv5WWO" },
     },
     aliases: ["Om Khalsoum", "Umm Kalthoum", "Om Kalsoum", "Oum Kalthoum"],
@@ -1306,9 +1306,9 @@ export const TERMS: Term[] = [
     title: "Minor Key",
     categories: ["Music"],
     definition:
-      "A minor key is a musical tonality centered on a minor tonic chord, with a minor third above its root. Its natural minor scale has the same notes and interval pattern as the Aeolian mode; harmonic and melodic minor forms alter certain notes to shape melodic movement and harmonic resolution. It is widely used in Western folk, classical, and popular music and can provide a strong sense of tonal arrival or resolution. Although often associated with melancholy, minor does not always mean sad. Tempo, phrasing, lyrics, and arrangement can make a minor-key song energetic, tender, or defiant; its emotional meaning cannot be read from the key alone.",
+      "Although often associated with melancholy, minor does not always mean sad. Tempo, phrasing, lyrics, and arrangement can make a minor-key song energetic, tender, or defiant; its emotional meaning cannot be read from the key alone. A minor key centers on a home note and a minor chord, whose third lies three semitones above that note. The natural minor scale comes from the Aeolian mode. Musicians sometimes raise its sixth or seventh notes to give melodies direction or make the return home feel stronger. Minor keys are widely used in folk, classical, and popular music.",
     inDylan:
-      "Dylan uses minor-key and minor-colored writing to create a range of moods, from the stark tension of Ballad of Hollis Brown to the intensity of his version of House of the Risin' Sun. The harmony works with the narrative and his vocal delivery rather than prescribing a single emotion. Heartbreak alone is not evidence of a minor key: most songs on Blood on the Tracks are in major keys, despite their painful subject matter. His songs show why musical tonality and lyrical mood should be considered separately, even when they reinforce one another.",
+      "Dylan uses minor-key and minor-colored writing to create a range of moods, from the stark tension of Ballad of Hollis Brown to the restless, minor-key atmosphere of One More Cup of Coffee (Valley Below). The harmony works with the narrative and his vocal delivery rather than prescribing a single emotion. Heartbreak alone is not evidence of a minor key: most songs on Blood on the Tracks are in major keys, despite their painful subject matter. His songs show why musical tonality and lyrical mood should be considered separately, even when they reinforce one another.",
     example: {
       title: "As I Went Out One Morning",
       note:
@@ -1322,7 +1322,7 @@ export const TERMS: Term[] = [
     title: "Major Key",
     categories: ["Music"],
     definition:
-      "A major key is a musical tonality centered on a major tonic chord, with a major third above its root, and generally drawing its notes from the major scale, whose notes and interval pattern are the same as the Ionian mode. It is widely used in Western folk, classical, and popular music and can provide a strong sense of tonal arrival or resolution. Although often associated with brightness, major does not always mean happy. Tempo, phrasing, lyrics, and arrangement can make a major-key song mournful, tense, or devastating; its emotional meaning cannot be read from the key alone.",
+      "Although often associated with brightness, major does not always mean happy. Tempo, phrasing, lyrics, and arrangement can make a major-key song mournful, tense, or devastating; its emotional meaning cannot be read from the key alone. A major key centers on a home note and a major chord, whose third lies four semitones above that note. It generally draws its notes from the major scale, which has the same pattern as the Ionian mode. Widely used in folk, classical, and popular music, major keys offer a framework of chords and melodies that can make returning to the home note feel resolved.",
     inDylan:
       "Many of Dylan's most enduring compositions are rooted in major keys, but their emotional range extends far beyond buoyancy or humor. A Hard Rain's a-Gonna Fall is major despite its images of suffering and catastrophe, as are most songs on Blood on the Tracks. Some of his saddest and most painful songs use major-key harmony: the sense of musical openness can sharpen, rather than soften, what the words describe. His work makes clear that a key supplies a harmonic framework, not a fixed emotional label, and that voice, rhythm, and narrative can transform how that framework feels.",
     example: {
@@ -1464,7 +1464,7 @@ export const TERMS: Term[] = [
     title: "Rhyme",
     categories: ["Songwriting"],
     definition:
-      "The repetition of similar sounding syllables, typically occurring at the ends of poetic lines, used to establish musicality, formal structure, and mnemonic emphasis within lyrics. Rhyme can be exact, such as cat and hat, or slant, where the vowel sounds align but the consonants differ, allowing for a broader and more sophisticated range of expressive possibilities in songwriting.",
+      "The repetition of similar sounds in words, often at the ends of lines, giving poetry and song musicality, structure, and memorable patterns. Rhyme has a long history across poetic and storytelling traditions, helping performers remember lines and listeners anticipate them. Ancient oral poets also relied on meter, repeated phrases, and formulas: Homer's Odyssey was composed in unrhymed verse, so its memory aids were not end rhyme. Shakespeare used rhyming couplets in his plays and patterned rhyme in his sonnets, alongside unrhymed blank verse. Rhyme can be exact, as in cat and hat, or slant, where sounds only partly match; both give songwriters ways to connect ideas and shape a phrase.",
     inDylan:
       "Rhyme is one of Dylan's sharpest and most versatile tools. He frequently stacks multiple rhymes in quick succession, buries internal rhymes deep within a single line, and stretches the pronunciation of words to force a match where one might not naturally exist. His mastery of the technique allows him to pair the profound with the absurd, using complex rhyme schemes to lock his intricate images into the listener's memory while maintaining the conversational flow of his delivery.",
     example: {
@@ -1816,7 +1816,7 @@ export const TERMS: Term[] = [
     title: "Nina Simone",
     categories: ["Influences"],
     definition:
-      "Classically trained pianist and singer who fused jazz, blues, gospel and civil rights protest into a singular, commanding voice. Known as the High Priestess of Soul, she brought conservatory discipline to a repertoire that stretched from Gershwin to the spirituals of the movement, and she treated every song as a statement of identity.",
+      "Classically trained pianist, singer, performer, and recording artist who fused jazz, blues, gospel and civil rights protest into a singular, commanding voice. Known as the High Priestess of Soul, she brought conservatory discipline to a repertoire that stretched from Gershwin to the spirituals of the movement, and she treated every song as a statement of identity.",
     inDylan:
       "Simone covered Dylan repeatedly — her readings brought out the emotional depth of his songs and showed how far his writing could travel outside folk. Dylan spoke about her with open admiration in his 2015 MusiCares Person of the Year speech: 'I used to cross paths with her in New York City at the Village Gate nightclub. These were the artists I looked up to. She recorded some of my songs that she learned directly from me. She was an overwhelming artist. Piano player and singer. Very strong woman, very outspoken and dynamite to see perform. That she was recording my songs validated for me everything I was about.' In the mid-1960s, when both artists were reshaping their respective forms, they were often discussed as parallel voices — writers and performers who refused the categories others tried to place them in.",
     example: {
@@ -1884,7 +1884,7 @@ export const TERMS: Term[] = [
     title: "Joni Mitchell",
     categories: ["People, Places & Moments"],
     definition:
-      "A Canadian songwriter, painter, and guitarist celebrated for her imaginative use and invention of numerous open tunings, painterly approach to harmony, and candid, emotionally detailed writing that fundamentally stretched what a pop song could confess. Her beautiful, unmistakable voice — a wide-ranging soprano marked by a characteristic slow vibrato — is as distinctive as her writing. Her career tracked a move from acoustic folk toward sophisticated jazz-inflected compositions while mining the depths of her own experience. She approached the guitar as an orchestra, utilizing and inventing a variety of open and other non-standard tunings to create a harmonic language that felt both ancient and modernist.",
+      "A Canadian singer, songwriter, painter, and guitarist celebrated for her imaginative use and invention of numerous open tunings, painterly approach to harmony, and candid, emotionally detailed writing that fundamentally stretched what a pop song could confess. Her beautiful, unmistakable voice — a wide-ranging soprano marked by a characteristic slow vibrato — is as distinctive as her writing. Her career tracked a move from acoustic folk toward sophisticated jazz-inflected compositions while mining the depths of her own experience. She approached the guitar as an orchestra, utilizing and inventing a variety of open and other non-standard tunings to create a harmonic language that felt both ancient and modernist.",
     inDylan:
       "Considered a peer rather than a follower, she toured with Dylan during the first leg of the 1975 Rolling Thunder Revue. While Dylan had already broadened songwriting into social, mythic, and interior territory, Mitchell pushed even further into the openly confessional, mapping private feeling with a specificity that made the personal landscape feel as vast as his symbolic one. Their creative relationship included mutual respect and occasionally sharp artistic competition.",
     example: {
@@ -2111,7 +2111,7 @@ export const TERMS: Term[] = [
     example: {
       title: "Tutti Frutti",
       note:
-        "Pure delivery over content \u2014 the voice, the piano and the beat carry everything, a lesson in performance as meaning.",
+        "Playful lyrics, exuberant vocal phrasing, propulsive piano, and a driving beat work together to make the song an explosion of joy — a lesson in how words and performance create meaning together.",
       media: { kind: "youtube", id: "uU50v4BR3w0", spotifyId: "2iXcvnD3d1gfLBum0cE5Eg" },
     },
     related: ["piano", "vocal-style", "rock"],

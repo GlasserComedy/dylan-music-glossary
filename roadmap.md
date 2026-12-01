@@ -1,6 +1,7 @@
 # Roadmap
 
-- [ ] Apply the latest uploaded Beatles, Time Signature and Umm Kulthoum changes, finish outstanding Burns/Singer-Songwriter/Strumming wording, and verify earlier notes.
+- [x] Apply the latest uploaded Beatles, Time Signature and Umm Kulthoum changes, finish outstanding Burns/Singer-Songwriter/Strumming wording, and verify earlier notes.
+- [x] Apply the latest Joni Mitchell, Little Richard, Major/Minor Key, Narrative, Nobel Prize, Nina Simone, Rhyme, Time Signature and Umm Kulthoum corrections; verify the updated entries.
 
 - [x] Apply the new uploaded Odetta, Rhyme, Pete Seeger, Rap/Hip Hop, Rhythm and Rock notes; confirm prior edits and verify song links.
 
