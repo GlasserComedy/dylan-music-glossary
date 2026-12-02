@@ -32,3 +32,5 @@
 - [x] Update Folklore Center connections, Chronicles description, and the Song to Woody recording links; verify the entry.
 
 - [x] Apply the Chuck Berry through Jimi Hendrix wording updates (riff line, drone "often", Van Ronk "avidly", Gospel singers, Imagery "often", Improvisation refocused on melody/instruments, Instrumental Nashville Skyline Rag, Cash "bass-driven", expanded Baez/Joni/Hendrix definitions).
+
+- [x] Apply the Joni Mitchell voice line, the Lennon quote opening Chuck Berry, the Minor Key rephrase, and drop the Odyssey line from Rhyme; verify the entries.
